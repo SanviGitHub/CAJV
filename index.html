@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Como Aprender a Jugar Valorant (CAJV)</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #0D0D0D;
+            color: #E0E0E0;
+            background-image: radial-gradient(circle at 1% 1%, rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+                              radial-gradient(circle at 99% 99%, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+            background-size: 30px 30px;
+        }
+
+        .accent-gray { color: #9E9E9E; }
+        .bg-card { background-color: rgba(23, 23, 23, 0.8); }
+        .border-soft { border-color: #2E2E2E; }
+        .accent-bg-hover:hover { background-color: #2E2E2E; }
+
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .fade-in-up {
+            opacity: 0;
+            animation: fadeInUp 0.8s ease-out forwards;
+        }
+        
+        .content-card {
+            backdrop-filter: blur(12px);
+            border: 1px solid #2E2E2E;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        @media (hover: hover) and (pointer: fine) {
+            .content-card:hover {
+                transform: translateY(-8px);
+                box-shadow: 0 0 30px rgba(224, 224, 224, 0.05);
+            }
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #0D0D0D; }
+        ::-webkit-scrollbar-thumb { background: #424242; border-radius: 4px; }
+        ::-webkit-scrollbar-thumb:hover { background: #616161; }
+    </style>
+</head>
+<body class="antialiased">
+
+    <button id="to-top-button" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+        class="fixed bottom-5 right-5 z-50 p-3 rounded-full bg-[#2E2E2E] text-white shadow-lg hidden transition-all duration-300 hover:bg-[#424242] hover:scale-110">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 15l7-7 7 7" /></svg>
+    </button>
+
+    <header class="h-screen w-full flex flex-col justify-center items-center text-center p-4 relative">
+        <div class="absolute inset-0 bg-black opacity-40"></div>
+        <div class="relative z-10">
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-black uppercase">
+                <span class="block text-white fade-in-up">Como Aprender a Jugar</span>
+                <span class="block accent-gray fade-in-up" style="animation-delay: 0.2s;">Valorant</span>
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 mt-4 max-w-3xl mx-auto fade-in-up" style="animation-delay: 0.5s;">
+                Una guía exhaustiva desde Recluta hasta Radiante. Domina cada aspecto del juego, desde la configuración inicial hasta la mentalidad de un profesional.
+            </p>
+            <a href="#nivel1" class="mt-8 inline-block bg-transparent border-2 border-soft text-white font-bold py-3 px-8 rounded-lg uppercase tracking-wider transition-all duration-300 accent-bg-hover fade-in-up" style="animation-delay: 0.8s;">
+                Comenzar el Viaje
+            </a>
+        </div>
+    </header>
+
+    <main class="container mx-auto px-4 py-16 space-y-24">
+
+        <section id="nivel1" class="scroll-mt-20">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-black uppercase"><span class="accent-gray">Nivel 1:</span> Recluta</h2>
+                <p class="text-xl text-gray-400 mt-2">Los Fundamentos Esenciales. Aquí se forja la base de tu leyenda.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <article class="content-card bg-card rounded-lg p-6">
+                    <h3 class="text-2xl font-bold accent-gray mb-4">1. Configuración Óptima</h3>
+                    <p class="text-gray-300 leading-relaxed">Tu viaje empieza antes de la primera ronda. Una buena configuración es como afilar tu espada.</p>
+                    <ul class="mt-4 space-y-2 text-sm list-disc list-inside text-gray-400">
+                        <li><strong>Sensibilidad del Ratón:</strong> Encuentra tu eDPI (DPI x Sensibilidad en juego). Un eDPI bajo (entre 200-400) es lo más común en pros. Te da más precisión.</li>
+                        <li><strong>Mira (Crosshair):</strong> Tu mira debe ser visible pero no distractora. Un punto pequeño o una cruz simple en un color que contraste (cian, verde) es ideal.</li>
+                        <li><strong>Gráficos:</strong> Prioriza FPS (Frames Per Second). Juega en pantalla completa. La mayoría de los pros usan todo en bajo.</li>
+                        <li><strong>Audio:</strong> Activa el HRTF. Esto mejora drásticamente el audio posicional 3D, permitiéndote saber de dónde vienen los sonidos.</li>
+                    </ul>
+                </article>
+                <article class="content-card bg-card rounded-lg p-6">
+                    <h3 class="text-2xl font-bold accent-gray mb-4">2. Movimiento y Posicionamiento</h3>
+                    <p class="text-gray-300 leading-relaxed">En Valorant, no eres un tanque. Eres un depredador. Muévete como tal.</p>
+                    <ul class="mt-4 space-y-2 text-sm list-disc list-inside text-gray-400">
+                        <li><strong>Caminar vs. Correr:</strong> CORRES para rotar, CAMINAS (Shift) para acechar. Correr hace ruido y revela tu posición.</li>
+                        <li><strong>Counter-Strafing:</strong> La técnica clave. Para disparar con 100% de precisión, debes estar quieto. Muévete (D), frena en seco con la tecla opuesta (A) y dispara.</li>
+                        <li><strong>Asomarse (Peeking):</strong> Nunca te asomes lento. Usa el counter-strafe para asomarte rápido ("jiggle peek") y obtener información sin arriesgarte.</li>
+                    </ul>
+                </article>
+                <article class="content-card bg-card rounded-lg p-6">
+                    <h3 class="text-2xl font-bold accent-gray mb-4">3. Disparo Fundamental</h3>
+                    <p class="text-gray-300 leading-relaxed">Las balas son tus palabras. Aprende a hablar con elocuencia y letalidad.</p>
+                    <ul class="mt-4 space-y-2 text-sm list-disc list-inside text-gray-400">
+                        <li><strong>Crosshair Placement:</strong> El hábito MÁS importante. Mantén tu mira SIEMPRE a la altura de la cabeza y pre-apuntando a las esquinas.</li>
+                        <li><strong>Control del Retroceso (Recoil):</strong> Cada arma tiene un patrón. Ve al campo de tiro, dispara a la pared y aprende a compensar moviendo el ratón hacia abajo.</li>
+                        <li><strong>Tapping vs. Bursting vs. Spraying:</strong> Tap (1 bala) para lejos, Burst (2-4 balas) para media distancia, Spray (ráfaga) solo para corta distancia.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="nivel2" class="scroll-mt-20">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-black uppercase"><span class="accent-gray">Nivel 2:</span> Agente</h2>
+                <p class="text-xl text-gray-400 mt-2">Conviértete en el arma. Domina tu rol y la economía de la guerra.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <article class="content-card bg-card rounded-lg p-6">
+                    <h3 class="text-2xl font-bold accent-gray mb-4">4. Entendiendo los Roles</h3>
+                    <p class="text-gray-300 leading-relaxed">Un equipo es una sinfonía. Cada instrumento tiene su momento para brillar.</p>
+                    <ul class="mt-4 space-y-3 text-sm text-gray-400">
+                        <li><strong class="text-white">Duelista:</strong> La punta de lanza. Entra primero y crea espacio.</li>
+                        <li><strong class="text-white">Iniciador:</strong> Obtiene información y facilita la entrada del equipo.</li>
+                        <li><strong class="text-white">Controlador:</strong> Usa humos para bloquear la visión y controlar el mapa.</li>
+                        <li><strong class="text-white">Centinela:</strong> Protege los flancos y controla áreas con trampas.</li>
+                    </ul>
+                </article>
+                <article class="content-card bg-card rounded-lg p-6">
+                    <h3 class="text-2xl font-bold accent-gray mb-4">5. La Economía: El Juego Mental</h3>
+                    <p class="text-gray-300 leading-relaxed">Una ronda se gana con balas, pero una partida se gana con créditos.</p>
+                    <ul class="mt-4 space-y-3 text-sm text-gray-400">
+                        <li><strong>Compra en equipo:</strong> O todos compran, o nadie compra. Es la regla de oro.</li>
+                        <li><strong>Tipos de Rondas:</strong> Full Buy (compra completa), Eco (guardar dinero), Force Buy (compra forzada y arriesgada), Bonus (ventaja tras ganar pistolas).</li>
+                        <li><strong>Gestión de la Ultimate:</strong> Recoge los orbes del mapa y no guardes tu ultimate para siempre. Úsala para asegurar rondas clave.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="nivel3" class="scroll-mt-20">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-black uppercase"><span class="accent-gray">Nivel 3:</span> Veterano</h2>
+                <p class="text-xl text-gray-400 mt-2">El juego dentro del juego. Tácticas, comunicación y dominio del mapa.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <article class="content-card bg-card rounded-lg p-6 md:col-span-2 lg:col-span-1">
+                    <h3 class="text-2xl font-bold accent-gray mb-4">6. Juego en Equipo y Comunicación</h3>
+                    <p class="text-gray-300 leading-relaxed">Cinco dedos son débiles. Un puño es fuerte. Sé el puño.</p>
+                    <ul class="mt-4 space-y-2 text-sm list-disc list-inside text-gray-400">
+                        <li><strong>Comunicación Clara:</strong> Qué, Dónde, Cuántos, Vida. (Ej: "Jett tocada 120 en Heaven de A").</li>
+                        <li><strong>Trading:</strong> Si un compañero pelea, prepárate para asomarte justo después y vengar su muerte. No dejes que muera en vano.</li>
+                        <li><strong>Jugar con Habilidades Aliadas:</strong> Aprovecha los humos, flashes y la información que te da tu equipo. Es un juego de 5.</li>
+                    </ul>
+                </article>
+                <article class="content-card bg-card rounded-lg p-6 md:col-span-2">
+                    <h3 class="text-2xl font-bold accent-gray mb-4">Glosario de Calls Comunes</h3>
+                    <div class="grid grid-cols-2 gap-x-4 gap-y-2 text-sm text-gray-400 mt-4">
+                        <p><strong class="text-white">Execute/Hit:</strong> Atacar un sitio AHORA con todo.</p>
+                        <p><strong class="text-white">Contact:</strong> Enemigo visto, pero sin pelear aún.</p>
+                        <p><strong class="text-white">Default:</strong> Estrategia inicial para controlar el mapa y obtener info.</p>
+                        <p><strong class="text-white">Lurk:</strong> Un jugador solo en otra zona para sorprender rotaciones.</p>
+                        <p><strong class="text-white">Trade:</strong> Intercambiar una muerte por otra.</p>
+                        <p><strong class="text-white">Crossfire:</strong> Dos o más jugadores apuntando a un ángulo desde diferentes posiciones.</p>
+                        <p><strong class="text-white">Saving:</strong> Sobrevivir la ronda para guardar tu arma.</p>
+                        <p><strong class="text-white">Lit/One-shot:</strong> Enemigo con muy poca vida.</p>
+                    </div>
+                </article>
+                <article class="content-card bg-card rounded-lg p-6">
+                    <h3 class="text-2xl font-bold accent-gray mb-4">7. Estrategias de Ataque</h3>
+                    <ul class="mt-4 space-y-2 text-sm list-disc list-inside text-gray-400">
+                        <li><strong>Default (Control de Mapa):</strong> Obtener información y atacar el sitio más débil.</li>
+                        <li><strong>Ejecución Rápida (Rush):</strong> Abrumar a los defensores con velocidad y utilidad coordinada.</li>
+                        <li><strong>Juego Post-Planta:</strong> Jugar desde diferentes ángulos ("crossfire") para defender la Spike.</li>
+                    </ul>
+                </article>
+                <article class="content-card bg-card rounded-lg p-6">
+                    <h3 class="text-2xl font-bold accent-gray mb-4">8. Estrategias de Defensa</h3>
+                    <ul class="mt-4 space-y-2 text-sm list-disc list-inside text-gray-400">
+                        <li><strong>Sostener (Hold):</strong> Usar habilidades para retrasar el avance enemigo y ganar tiempo para las rotaciones.</li>
+                        <li><strong>Retake (Recuperación):</strong> Agruparse y usar utilidad coordinada para retomar un sitio perdido.</li>
+                        <li><strong>Juego de Información:</strong> Usar habilidades o "jiggle peeks" para saber dónde están los enemigos sin arriesgarse.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="nivel4" class="scroll-mt-20">
+             <div class="text-center mb-12">
+                <h2 class="text-4xl font-black uppercase"><span class="accent-gray">Nivel 4:</span> Radiante</h2>
+                <p class="text-xl text-gray-400 mt-2">La cima de la montaña. Aquí se pelea con la mente, no solo con las manos.</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <article class="content-card bg-card rounded-lg p-6">
+                    <h3 class="text-2xl font-bold accent-gray mb-4">9. Game Sense: El Sexto Sentido</h3>
+                    <ul class="mt-4 space-y-3 text-sm text-gray-400">
+                        <li><strong>Timings y Rotaciones:</strong> Aprende cuánto tarda un enemigo en rotar. Usa esa ventana de tiempo a tu favor.</li>
+                        <li><strong>Leer la Economía Enemiga:</strong> Predice qué armas tendrán tus oponentes basándote en su dinero y el resultado de rondas anteriores.</li>
+                        <li><strong>Condicionamiento y Mind Games:</strong> Repite una jugada para que el enemigo se confíe y luego sorpréndelo con algo completamente diferente.</li>
+                    </ul>
+                </article>
+                <article class="content-card bg-card rounded-lg p-6">
+                    <h3 class="text-2xl font-bold accent-gray mb-4">10. Mentalidad y Mejora Continua</h3>
+                    <ul class="mt-4 space-y-3 text-sm text-gray-400">
+                        <li><strong>Control del Tilt:</strong> No dejes que la frustración te domine. Concéntrate en tu propio juego y en dar buena información.</li>
+                        <li><strong>VOD Review:</strong> Graba y revisa tus partidas para analizar tus errores desde una perspectiva objetiva. Es la forma más rápida de mejorar.</li>
+                        <li><strong>Rutina de Entrenamiento:</strong> Calienta tu puntería en el campo de tiro o Aim Lab y juega Deathmatch antes de tus partidas clasificatorias.</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section id="nivel5" class="scroll-mt-20">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-black uppercase"><span class="accent-gray">Nivel 5:</span> El Estratega</h2>
+                <p class="text-xl text-gray-400 mt-2">Visualiza la jugada. Ejecuta con precisión. Adapta y conquista.</p>
+            </div>
+            <div class="content-card bg-card rounded-lg p-6">
+                <h3 class="text-2xl font-bold accent-gray mb-4">Análisis Táctico: Ejecución en Ascent (Sitio A)</h3>
+                <div class="space-y-6 text-gray-400 leading-relaxed">
+                    <p>Una ejecución exitosa no es una serie de acciones individuales, es una sinfonía de habilidades sincronizadas. Analicemos una toma del sitio A en Ascent con una composición de equipo común: <strong class="text-white">Omen, Jett, Sova, KAY/O y un Cypher como lurker.</strong></p>
+                    
+                    <div>
+                        <h4 class="font-bold text-lg text-white mb-2">Paso 1: La Preparación (0-5 segundos)</h4>
+                        <p>El equipo se agrupa en A Main. El IGL (In-Game Leader) hace la llamada: "Execute A en 3... 2... 1...". El objetivo es aislar completamente el sitio y entrar con ventaja.</p>
+                    </div>
+
+                    <div>
+                        <h4 class="font-bold text-lg text-white mb-2">Paso 2: El Inicio (La "Go" Signal)</h4>
+                        <p><strong class="text-purple-400">OMEN</strong> es el director de orquesta. Lanza su primer humo para tapar <strong class="text-white">Heaven</strong> (la ventana de arriba). Inmediatamente después, lanza el segundo para bloquear la entrada desde <strong class="text-white">CT Spawn</strong>. El sitio queda visualmente dividido, forzando a los defensores a jugar a ciegas o a reposicionarse.</p>
+                        <p class="mt-2">Simultáneamente, <strong class="text-blue-400">SOVA</strong>, desde una posición segura en A Main, dispara su <strong class="text-white">Flecha de Reconocimiento</strong> con un rebote para que aterrice en la parte trasera del sitio. Esta flecha revela a cualquiera que esté jugando detrás del generador o en las esquinas profundas.</p>
+                    </div>
+
+                    <div>
+                        <h4 class="font-bold text-lg text-white mb-2">Paso 3: La Entrada Violenta</h4>
+                        <p>Con la información de la flecha y los humos en su sitio, es el turno de la agresión. <strong class="text-indigo-400">KAY/O</strong> lanza su <strong class="text-white">FLASH/drive</strong> por encima del muro, cegando a los enemigos revelados o a los que juegan cerca de la entrada. Justo cuando el flash explota, <strong class="text-teal-400">JETT</strong> activa su <strong class="text-white">Tailwind (Dash)</strong> y se lanza hacia el sitio, buscando refugio detrás de las cajas o el generador. Su trabajo no es morir, sino crear una distracción masiva y sobrevivir, forzando a los defensores a dividir su atención.</p>
+                    </div>
+
+                    <div>
+                        <h4 class="font-bold text-lg text-white mb-2">Paso 4: El Factor Sorpresa y el Control</h4>
+                        <p>Mientras los 4 jugadores crean un caos coordinado en A, <strong class="text-green-400">CYPHER</strong>, nuestro <strong class="text-white">lurker</strong>, ha estado caminando sigilosamente por Mid hacia B. Suena la ejecución en A, y los defensores de B empiezan a rotar. El trabajo de Cypher es interceptar a estos rotadores por la espalda, consiguiendo asesinatos fáciles y creando pánico en el equipo enemigo. Esto evita que nuestro equipo sea colapsado en el sitio A.</p>
+                        <p class="mt-2">El resto del equipo sigue a Jett, eliminando a los enemigos restantes y plantando la Spike en una posición segura para defenderla desde A Main y Hell (debajo de Heaven).</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+    </main>
+
+    <footer class="bg-transparent mt-24 py-8 text-center">
+        <p class="text-gray-500">Guía creada con la mentalidad de un estratega. Ahora ve y conquista.</p>
+        <p class="text-xs text-gray-700 mt-2">CAJV - Como Aprender a Jugar Valorant</p>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const toTopButton = document.getElementById('to-top-button');
+            window.addEventListener('scroll', () => {
+                if (window.pageYOffset > 300) {
+                    toTopButton.classList.remove('hidden');
+                } else {
+                    toTopButton.classList.add('hidden');
+                }
+            }, { passive: true });
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('fade-in-up');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            document.querySelectorAll('.content-card, section > div:first-child, h1 > span').forEach(el => {
+                observer.observe(el);
+            });
+        });
+    </script>
+</body>
+</html>
